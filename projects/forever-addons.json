@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-25",
+  "updated": "2026-12-07",
   "categories": [
     {
       "id": "quest",
@@ -42,6 +42,16 @@
         "dungeonjournal",
         "rurutia",
         "hunterpetinfo"
+      ]
+    },
+    {
+      "id": "pvp",
+      "name": "戰場與野外 PvP",
+      "description": "戰場據點倒數、團隊集火與野外敵人警示。",
+      "addons": [
+        "capping",
+        "bgenemies",
+        "zenialwatch"
       ]
     },
     {
@@ -631,6 +641,69 @@
           "author": "MysticalOS／DBM 團隊",
           "description": "世界首領機制資料，隨團隊套件提供。",
           "url": "https://github.com/DeadlyBossMods/DBM-Vanilla"
+        }
+      ]
+    },
+    {
+      "id": "capping",
+      "name": "Capping Battleground Timers",
+      "title": "戰場計時",
+      "description": "在阿拉希盆地、奧特蘭克山谷等戰場查看據點倒數，也能追蹤旗幟重生。",
+      "author": "Funkeh（BigWigsMods）",
+      "url": "https://www.curseforge.com/wow/addons/capping-bg-timers",
+      "download": "https://www.curseforge.com/wow/addons/capping-bg-timers/files/all",
+      "contribution": "沿用作者提供的繁中。從小黑總入口開啟設定，或輸入 /capping。",
+      "upcoming": false,
+      "modules": [
+        {
+          "name": "Capping",
+          "description": "戰場事件與計時條。",
+          "author": "Funkeh（BigWigsMods）",
+          "url": "https://www.curseforge.com/wow/addons/capping-bg-timers"
+        },
+        {
+          "name": "Capping_Options",
+          "description": "開啟設定時載入，與主插件一起安裝。",
+          "author": "Funkeh（BigWigsMods）",
+          "url": "https://www.curseforge.com/wow/addons/capping-bg-timers"
+        }
+      ]
+    },
+    {
+      "id": "bgenemies",
+      "name": "Battlegrounds Enemies Forever",
+      "title": "戰場敵人名單",
+      "description": "在 10／15 人戰場列出敵方玩家，點名字選取目標，並查看有幾位隊友正在集火。40 人戰場會隱藏名單。",
+      "author": "Oxy1234（oxyburdalo）",
+      "url": "https://www.curseforge.com/wow/addons/battlegrounds-enemies",
+      "download": "https://www.curseforge.com/wow/addons/battlegrounds-enemies/files/all",
+      "contribution": "使用作者英文及西班牙文介面。小黑總入口可直接開設定，指令為 /bge options。",
+      "upcoming": false,
+      "modules": [
+        {
+          "name": "BattlegroundsEnemies",
+          "description": "顯示可觀察的血量、職業和隊友選取人數。",
+          "author": "Oxy1234（oxyburdalo）",
+          "url": "https://www.curseforge.com/wow/addons/battlegrounds-enemies"
+        }
+      ]
+    },
+    {
+      "id": "zenialwatch",
+      "name": "ZENIAL Watch",
+      "title": "野外敵人警示",
+      "description": "在野外，已偵測的敵人選中你、盜賊消失或德魯伊進入潛行時可發出提示。警示取決於當下遊戲能觀察到的動作。",
+      "author": "kennobe（ZENIAL）",
+      "url": "https://www.curseforge.com/wow/addons/zenial-watch",
+      "download": "https://www.curseforge.com/wow/addons/zenial-watch/files/all",
+      "contribution": "沿用作者原版介面。小黑總入口可開啟設定，也可輸入 /zwatch。",
+      "upcoming": false,
+      "modules": [
+        {
+          "name": "ZenialWatch",
+          "description": "附近敵人、提示音與已觀察事件的紀錄。",
+          "author": "kennobe（ZENIAL）",
+          "url": "https://www.curseforge.com/wow/addons/zenial-watch"
         }
       ]
     }
